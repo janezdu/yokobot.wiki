@@ -1,4 +1,3 @@
-# YokoBot API  
 Objective: return the best outfits, can serve different platforms. Warning: not implemented, mostly speculative
 
 ## GET
