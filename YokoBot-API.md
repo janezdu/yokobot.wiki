@@ -47,4 +47,5 @@ A json object listing the ideal order.
 "background": [203,204...],
 "makeup": [3,15,12 ...]
 }
+```
 Accessories are *not* split into subcategories; this is handled by the front end. 
