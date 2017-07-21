@@ -44,8 +44,8 @@ A json object listing the ideal order.
 {
 "hair": [33, 23, 44 ...],
 ...
-"background": [203,204...],
+"accessories": [203,204...],
 "makeup": [3,15,12 ...]
 }
 ```
-Accessories are *not* split into subcategories; this is handled by the front end. 
+Accessories are *not* split into subcategories. Consider creating a different query that does specifically retrieve only one category of items. This is effectively a special case of `/partial/custom`, though.
