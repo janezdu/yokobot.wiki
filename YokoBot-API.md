@@ -37,7 +37,7 @@ Note that in the attribute weight sections (e.g. `"pureweight":1`), 1 correspond
 "stage": {"pure":true...},
 "wardrobe": { "hair1":true,...}
 }
-
+```
 ## Response:
 A json object listing the ideal order.
 ```json
