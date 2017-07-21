@@ -26,10 +26,9 @@ Note that in the attribute weight sections (e.g. `"pureweight":1`), 1 correspond
 * `/partial/stage?<#>` Gets guide for preset stage with custom wardrobe specified by
 ```json
 {
-"hair1": true,
-"hair2": false,
+"hair": [1,3,4,5,6],
 ...
-"makeup30": false
+"makeup": [3,30]
 }
 ```
 * `/partial/custom` Gets guide for custom stage with custom wardrobe. 
@@ -38,3 +37,14 @@ Note that in the attribute weight sections (e.g. `"pureweight":1`), 1 correspond
 "stage": {"pure":true...},
 "wardrobe": { "hair1":true,...}
 }
+
+## Response:
+A json object listing the ideal order.
+```json
+{
+"hair": [33, 23, 44 ...],
+...
+"background": [203,204...],
+"makeup": [3,15,12 ...]
+}
+Accessories are *not* split into subcategories; this is handled by the front end. 
